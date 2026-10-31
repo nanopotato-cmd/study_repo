@@ -32,6 +32,7 @@
 - [CI-pipeline](DevOps/CI/CI-pipeline.md)
 - [CI/CD practice](DevOps/CD/final.md)
 - [CD Rollback/FeatureFlag](DevOps/CD/Rollback_and_FeatureFlag.md)
+- [Jenkins](DevOps/Jenkins.md)
 
 ---
 
@@ -60,6 +61,9 @@
 - [SRE](SRE/SRE.md)
 - [Kafka](SRE/Kafka.md)
 - [ClickHouse](SRE/ClickHouse.md)
+- [Monitoring](DevOps/monitoring/monitoring.md)
+- [VictoriaMetrics](DevOps/monitoring/VictoriaMetrics.md)
+- [Nginx_Observability](DevOps/monitoring/final_nginx_observability.md)
 
 ---
 
